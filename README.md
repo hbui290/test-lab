@@ -1,18 +1,21 @@
 # Test Lab
 
-This repo is a public index for archived experiments, quick tests, and sandbox work.
+This repo is a public home for archived experiments, quick tests, and sandbox work.
 
 It exists to keep public test projects grouped under one clear label without deleting any commit history from the original repositories.
 
-## Archived repos
+## Imported histories
 
-- [test-100-commits](https://github.com/hbui290/test-100-commits) — commit-chain test repo
-- [Test01](https://github.com/hbui290/Test01) — small test repo
-- [Test02](https://github.com/hbui290/Test02) — small test repo
-- [Test03](https://github.com/hbui290/Test03) — fork-based test repo
+- [archived/test-100-commits](./archived/test-100-commits) — imported with original commit history from [hbui290/test-100-commits](https://github.com/hbui290/test-100-commits)
+- [archived/Test03](./archived/Test03) — imported with original commit history from [hbui290/Test03](https://github.com/hbui290/Test03)
+
+## Archived references
+
+- [archived/Test01](./archived/Test01) — reference for the archived public repo [hbui290/Test01](https://github.com/hbui290/Test01)
+- [archived/Test02](./archived/Test02) — reference for the archived public repo [hbui290/Test02](https://github.com/hbui290/Test02)
 
 ## Notes
 
-- The linked repos remain public.
-- Their commit history stays intact.
-- This repo is only a clean landing page for sandbox and test work.
+- The original repos remain public.
+- Imported histories stay intact inside this repo.
+- This repo now acts as both an index and a consolidation point for sandbox and test work.
